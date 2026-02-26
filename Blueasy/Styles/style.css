@@ -1,0 +1,1081 @@
+@charset "utf-8";
+/* Fuente desde Google Fonts (los .ttf se cargan con @font-face, no con @import) */
+@import url('https://fonts.googleapis.com/css2?family=Fredericka+the+Great&display=swap');
+
+/* ========== RESET Y BASE ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans', sans-serif;
+}
+
+/* ========== ENCABEZADO / BARRA DE NAVEGACIÓN ========== */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px 50px;
+    background-color: rgba(59, 64, 70, 0.8); /* Negro semitransparente */
+    z-index: 2000;
+}
+
+/* Logo del header */
+.logo h2 {
+    color: white;
+    font-size: 24px;
+    font-weight: 300;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.logo b {
+  color: #00bcd4; /* Azul claro para la letra "e" */
+}
+
+/* Enlaces de navegación */
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+.nav a:hover {
+    color: #00bcd4;
+    outline: 2px solid #00bcd4;
+    transition: 1s;
+}
+
+/* ========== SECCIÓN HERO ========== */
+.section-hero {
+    position: relative;
+    height: 100vh;
+    background: url('../Assets/images/Fondo.png') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    padding-top: 80px; /* Espacio para el header fijo */
+}
+
+.hero-quote {
+    position: relative;
+    z-index: 2;
+    color: white;
+    margin: 10px 0;
+}
+
+.hero-quote h1 {
+    font-size: 36px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 15px 20px;
+    display: inline-block;
+}
+
+/* ========== SECCIÓN SERVICIOS (Coffee, Instant, Serious, Frame) ========== */
+.section-services {
+    display: flex;
+    flex-direction: column;   /* tarjetas una debajo de la otra */
+    align-items: center;
+    background-color: #00bcd4;
+    color: #fff;
+    padding: 40px 20px;
+    gap: 40px;
+}
+
+.service-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    text-align: center;
+}
+
+.service-card img {
+    width: 70px;
+    height: 70px;
+}
+
+.service-card h2 {
+    font-weight: lighter;
+    font-size: 28px;
+}
+
+.service-card p {
+    font-size: 14px;
+}
+
+/* ========== SECCIÓN PORTAFOLIO / GALERÍA ========== */
+.section-portfolio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.portfolio-header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px 50px;
+}
+
+.portfolio-header .logo h1 {
+    font-size: 29px;
+    font-weight: 300;
+    color: #60616e;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.portfolio-header .logo h1::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 70px;
+    height: 3px;
+    background-color: #60616e;
+}
+
+.portfolio-header .nav a {
+    color: #60616e;
+}
+
+.portfolio-gallery {
+    margin: 25px 180px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.portfolio-gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* ========== SECCIÓN VIDEO / JUST DEFAULT SECTION ========== */
+.section-video {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    background-color: #60616e;
+}
+
+.video-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 20px;
+    margin-left: 170px;
+    gap: 20px;
+}
+
+.video-content h1 {
+    font-size: 29px;
+    font-weight: 300;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.video-content h1::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 70px;
+    height: 3px;
+    background-color: #fff;
+}
+
+.video-content p {
+    font-size: 12px;
+    color: #fff;
+    width: 100%;
+    max-width: 600px;
+}
+
+.video-thumb {
+    padding: 40px 60px;
+    margin: 20px 130px;
+    width: 45%;
+    height: 100%;
+}
+
+.video-content .button {
+    background-color: #60616e;
+    width: 50%;
+    color: #000;
+    border: #000 solid 2px;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.video-content .button:hover {
+    background-color: #000;
+    color: #fff;
+    transition: 0.5s;
+}
+
+/* ========== SECCIÓN TWITTER ========== */
+.section-twitter {
+    background-color: #00bcd4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.section-twitter .section-title-row {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    padding: 30px 195px;
+}
+
+.section-twitter .section-title-row h1 {
+    font-size: 29px;
+    font-weight: 300;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.section-twitter .section-title-row h1::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 70px;
+    height: 3px;
+    background-color: #fff;
+}
+
+.section-twitter .section-title-row img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.section-twitter p {
+    font-size: 19px;
+    color: #fff;
+    width: 100%;
+    padding: 0px 195px;
+    margin-bottom: 40px;
+    margin-top: -20px;
+}
+
+/* ========== SECCIÓN WHO IS JOHN DOE? ========== */
+.section-who-is-john {
+    background-image: url('../Assets/images/bg_whoIs.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 70vh;
+}
+
+.section-who-is-john .who-is-bio {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 30px 200px;
+    gap: 10px;
+}
+
+.section-who-is-john .who-is-bio h1 {
+    font-size: 29px;
+    font-weight: 300;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.section-who-is-john .who-is-bio h1::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 70px;
+    height: 3px;
+    background-color: #fff;
+}
+
+.section-who-is-john .who-is-bio p {
+    font-size: 16px;
+    color: #fff;
+    width: 150%;
+}
+
+.section-who-is-john .who-is-social-col .who-is-extra {
+    margin-top: 120px;
+}
+
+.section-who-is-john .who-is-social-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 70px 200px;
+    gap: 10px;
+}
+
+.section-who-is-john .who-is-social-col p {
+    font-size: 16px;
+    color: #fff;
+    width: 120%;
+}
+
+.social-links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.social-links a:hover {
+    opacity: 0.5;
+    transition: 0.5s;
+}
+
+/* ========== SECCIÓN TESTIMONIOS ========== */
+.section-testimonials {
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.section-testimonials .section-title-row {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    padding: 30px 195px;
+}
+
+.section-testimonials .section-title-row h1 {
+    font-size: 29px;
+    font-weight: 300;
+    color: #60616e;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.section-testimonials .section-title-row h1::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 70px;
+    height: 3px;
+    background-color: #60616e;
+}
+
+.section-testimonials .section-title-row img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.section-testimonials p {
+    font-size: 19px;
+    color: #60616e;
+    width: 100%;
+    padding: 0px 195px;
+    margin-bottom: 40px;
+    margin-top: -20px;
+}
+
+.section-testimonials .testimonial-author {
+    font-size: 15px;
+    color: #00bcd4;
+    font-weight: bolder;
+}
+
+/* ========== SECCIÓN CONTACTO / FORMULARIO ========== */
+.section-contact {
+    background-image: url('../Assets/images/bg_contact.png');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    padding: 80px 20px;
+    position: relative;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-contact .contact-container {
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-contact h1 {
+    font-size: 32px;
+    font-weight: 300;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-contact h1::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    left: 0;
+    width: 70px;
+    height: 3px;
+    background-color: #fff;
+}
+
+.section-contact .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    width: 100%;
+}
+
+/* Estilos del formulario */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.form-group input,
+.form-group textarea {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    padding: 12px;
+    color: white;
+    font-size: 16px;
+    width: 100%;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #00bcd4; /* Azul turquesa al hacer focus */
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* Columna derecha - información */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-top: 25px; /* Alinear con los inputs */
+}
+
+.contact-info p {
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.contact-info p:first-child {
+    margin-bottom: 10px;
+}
+
+.contact-info p:last-child {
+    font-style: normal;
+    line-height: 2;
+}
+
+/* Botón MESSAGE: alineado con la columna del formulario, debajo del grid */
+.section-contact .btn {
+    display: inline-block;
+    background: #00bcd4;
+    color: white;
+    padding: 20px 40px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 40px;
+    margin-left: 0;
+    transition: all 0.3s;
+    cursor: pointer;
+    text-align: center;
+}
+
+.section-contact .btn:hover {
+    background: white;
+    color: #003366;
+    border-color: white;
+}
+
+/* ========== PIE DE PÁGINA ========== */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+    background-color: rgba(59, 64, 70, 0.95);
+    color: #fff;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 5px;
+}
+
+.footer-links a:hover {
+    color: #00bcd4;
+}
+
+.copyright p {
+    margin: 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* ========== MEDIA QUERIES RESPONSIVE ========== */
+
+/* 352 – 480px: smaller smartphones  */
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        padding: 12px 16px;
+    }
+
+    .logo h2 {
+        font-size: 18px;
+    }
+
+    .nav {
+        margin-top: 8px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav a {
+        margin: 4px 8px;
+        font-size: 12px;
+    }
+
+    .section-hero {
+        height: auto;
+        padding: 90px 12px 50px;
+    }
+
+    .hero-quote h1 {
+        font-size: 20px;
+        padding: 8px 12px;
+    }
+
+    .section-services {
+        padding: 30px 16px;
+    }
+
+    .portfolio-gallery {
+        grid-template-columns: 1fr 1fr;
+        margin: 16px;
+    }
+
+    .portfolio-gallery img {
+        height: 160px;
+    }
+
+    .section-video {
+        flex-direction: column;
+        padding: 30px 0;
+    }
+
+    .video-content {
+        margin-left: 0;
+        padding: 16px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .video-content h1::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .video-thumb {
+        margin: 10px 16px;
+        padding: 8px;
+        width: 100%;
+    }
+
+    .section-twitter .section-title-row,
+    .section-testimonials .section-title-row {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 16px;
+    }
+
+    .section-twitter p,
+    .section-testimonials p {
+        padding: 0 16px;
+        font-size: 14px;
+    }
+
+    .section-who-is-john {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        padding: 30px 0;
+        text-align: center;
+    }
+
+    .section-who-is-john .who-is-bio,
+    .section-who-is-john .who-is-social-col {
+        margin: 16px;
+        width: 100%;
+        align-items: center;
+    }
+
+    .section-who-is-john .who-is-bio h1::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .section-who-is-john .who-is-bio p,
+    .section-who-is-john .who-is-social-col p {
+        width: 100%;
+        max-width: 480px;
+        margin: 0 auto 12px;
+        padding: 0 12px;
+    }
+
+    .social-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-contact {
+        padding: 40px 12px;
+    }
+
+    .section-contact h1 {
+        font-size: 22px;
+    }
+
+    .section-contact .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .section-contact .btn {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 8px;
+        padding: 16px;
+        text-align: center;
+    }
+
+    .footer-links {
+        margin-bottom: 8px;
+    }
+}
+
+/* 481px – 768px: tablets y larger smartphones */
+@media (min-width: 481px) and (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .logo h2 {
+        font-size: 20px;
+    }
+
+    .nav {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav a {
+        margin: 5px 10px;
+        font-size: 13px;
+    }
+
+    .section-hero {
+        height: auto;
+        padding: 100px 15px 60px;
+    }
+
+    .hero-quote h1 {
+        font-size: 24px;
+        padding: 10px 15px;
+    }
+
+    .section-services {
+        padding: 40px 20px;
+    }
+
+    .portfolio-gallery {
+        grid-template-columns: 1fr 1fr;
+        margin: 20px;
+    }
+
+    .portfolio-gallery img {
+        height: 180px;
+    }
+
+    .section-video {
+        padding: 40px 0;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .video-content {
+        margin-left: 0;
+        padding: 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .video-content h1::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .video-thumb {
+        margin: 10px 20px;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .section-twitter .section-title-row,
+    .section-testimonials .section-title-row {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 20px;
+    }
+
+    .section-twitter p,
+    .section-testimonials p {
+        padding: 0 20px;
+        font-size: 16px;
+    }
+
+    .section-who-is-john {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: auto;
+        padding: 40px 0;
+        text-align: center;
+    }
+
+    .section-who-is-john .who-is-bio,
+    .section-who-is-john .who-is-social-col {
+        margin: 20px 20px;
+        width: 100%;
+        align-items: center;
+    }
+
+    .section-who-is-john .who-is-bio h1::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .section-who-is-john .who-is-bio p,
+    .section-who-is-john .who-is-social-col p {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto 15px;
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .social-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-contact {
+        padding: 60px 15px;
+    }
+
+    .section-contact h1 {
+        font-size: 26px;
+    }
+
+    .section-contact .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .section-contact .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .footer-links {
+        margin-bottom: 10px;
+    }
+}
+
+/* 769px – 920px: laptops pequeños y tablets grandes */
+@media (min-width: 769px) and (max-width: 920px) {
+    .header {
+        justify-content: space-around;
+        padding: 15px 20px;
+    }
+
+    .logo h2 {
+        font-size: 20px;
+    }
+
+    .nav a {
+        font-size: 14px;
+        padding: 5px 8px;
+    }
+
+    .section-services {
+        padding: 40px 40px;
+    }
+
+    .portfolio-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        margin: 25px 40px;
+    }
+
+    .section-video {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .video-content {
+        margin-left: 0;
+        padding: 20px;
+        width: 80%;
+    }
+
+    .video-thumb {
+        width: 100%;
+        margin: 20px 40px;
+        padding: 20px;
+    }
+
+    .section-twitter .section-title-row,
+    .section-testimonials .section-title-row {
+        padding: 30px 40px;
+    }
+
+    .section-twitter p,
+    .section-testimonials p {
+        padding: 0 40px;
+    }
+
+    .section-who-is-john {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .section-who-is-john .who-is-bio,
+    .section-who-is-john .who-is-social-col {
+        margin: 20px 40px;
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .section-who-is-john .who-is-bio h1::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .section-who-is-john .who-is-bio p,
+    .section-who-is-john .who-is-social-col p {
+        font-size: 14px;
+        line-height: 1.6;
+        max-width: 600px;
+        margin: 0 auto 15px;
+        text-align: center;
+    }
+
+    .social-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-contact .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .section-contact .btn {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        padding: 25px;
+        text-align: center;
+    }
+}
+
+/* 921px – 1279px: desktops */
+@media (min-width: 921px) and (max-width: 1279px) {
+    .logo h2 {
+        font-size: 30px;
+    }
+
+    .nav a {
+        font-size: 19px;
+        padding: 5px 8px;
+    }
+
+    .section-services {
+        padding: 40px 100px;
+    }
+
+    .service-card h2 {
+        font-size: 34px;
+    }
+
+    .service-card p {
+        font-size: 17px;
+    }
+
+    .portfolio-gallery {
+        margin: 25px 80px;
+    }
+
+    .section-twitter .section-title-row,
+    .section-testimonials .section-title-row {
+        padding: 30px 120px;
+    }
+
+    .section-twitter p,
+    .section-testimonials p {
+        padding: 0 120px;
+        font-size: 18px;
+    }
+
+    .section-who-is-john .who-is-bio,
+    .section-who-is-john .who-is-social-col {
+        margin: 30px 120px;
+    }
+
+    .section-who-is-john {
+        height: 80vh;
+    }
+
+    .section-contact .contact-grid {
+        gap: 30px;
+    }
+
+    .contact-info {
+        margin-right: 80px;
+    }
+
+    .contact-info p {
+        font-size: 16px;
+        max-width: 70%;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        max-width: 120%;
+    }
+
+    .footer {
+        padding: 30px 4px;
+    }
+}
+
+/* 1280px en adelante: larger desktops and monitors */
+@media (min-width: 1280px) {
+    .section-services {
+        padding: 20px 190px;
+    }
+
+    .portfolio-gallery {
+        margin: 25px 180px;
+    }
+
+    .section-twitter .section-title-row,
+    .section-testimonials .section-title-row {
+        padding: 30px 195px;
+    }
+
+    .section-twitter p,
+    .section-testimonials p {
+        padding: 0 195px;
+    }
+
+    .section-who-is-john .who-is-bio {
+        margin: 30px 200px;
+    }
+
+    .section-who-is-john .who-is-social-col {
+        margin: 70px 200px;
+    }
+}
